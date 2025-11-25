@@ -1,0 +1,159 @@
+body {
+    margin: 0px;
+}
+
+header {
+    height: 80px;
+    padding: 0 150px;
+    background: linear-gradient(to right, rgb(142, 122, 255), rgb(127, 88, 255));
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: space-around;
+}
+
+header h1 {
+    color: white;
+    font-size: 30px;
+    text-align: start;
+    width: 100%;
+    margin: auto;
+    top: 10px;
+    position: relative;
+}
+
+header a {
+    color: white;
+    padding: 13px;
+    text-decoration: none;
+    margin: auto;
+    position: relative;
+    top: -20px;
+}
+
+a::before {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 5px;
+    background-color: white;
+    top: 30px;
+    transition: 0.6s;
+}
+
+a:hover::before {
+    width: 100%;
+
+}
+
+.bosh {
+    background: linear-gradient(to right, rgb(214, 205, 252), rgb(101, 109, 169));
+    padding: 100px 200px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    gap: 10px;
+}
+
+.bosh h1 {
+    font-size: 60px;
+    width: 700px;
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+    color: rgba(95, 39, 250, 0.819);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.bosh p {
+    font-size: 25px;
+    margin: auto;
+    width: 830px;
+    padding: 10px;
+    text-align: center;
+    color: rgba(95, 39, 250, 0.819);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+button {
+    color: white;
+    background-color: rgba(95, 39, 250, 0.819);
+    padding: 10px;
+    width: 180px;
+    border-radius: 20px;
+    height: 50px;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    transition: 0.6s;
+}
+
+button:hover {
+    transform: translate(0px, -10px);
+}
+
+.malumot {
+    background-color: white;
+    padding: 10px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.malumot h1 {
+    width: 100%;
+    margin: 0 200px;
+    padding: 10px;
+    text-align: center;
+    color: rgba(95, 39, 250, 0.819);
+    font-size: 40px;
+}
+
+.malumot div {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(111, 75, 255, 0.385);
+    text-align: start;
+    height: 200px;
+    transition: 0.6s;
+}
+
+.malumot p{
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.578);
+}
+.malumot h2{
+    color: rgba(0, 0, 0, 0.793);
+}
+.malumot div:hover{
+    transform: translate(0px,-10px);
+}
+.fikr h1{
+    margin: 0 200px;
+    padding: 10px;
+    text-align: center;
+    color: rgba(95, 39, 250, 0.819);
+    font-size: 40px;
+}
+.fikr{
+    background-color: rgb(237, 237, 237);
+    padding: 10px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.fikr div{
+    background-color: white;
+    height: 300px;
+    width: 600px;
+    text-align: center;
+    padding: 10px;
+}
